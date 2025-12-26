@@ -1,0 +1,16 @@
+Metrics for pima
+Accuracy: 0.7142857142857143
+Precision: 0.6041666666666666
+Recall: 0.5370370370370371
+F1: 0.5686274509803921
+ROC AUC: 0.7908333333333333
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.76      0.81      0.79       100
+           1       0.60      0.54      0.57        54
+
+    accuracy                           0.71       154
+   macro avg       0.68      0.67      0.68       154
+weighted avg       0.71      0.71      0.71       154

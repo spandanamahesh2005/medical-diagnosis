@@ -1,0 +1,11 @@
+Dataset: pima
+Best k: 21
+Accuracy: 0.7143
+ROC AUC: 0.7908
+F1: 0.5686
+
+Dataset: social
+Best k: 1
+Accuracy: 0.5750
+ROC AUC: 0.5750
+F1: 0.6047

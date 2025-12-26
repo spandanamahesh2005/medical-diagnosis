@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Model artifacts
+*.joblib
+*.pkl
+model/
+
+# Data
+data/
+
+# Plots and reports
+*.png
+*.pdf
+
+# Env files
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/
+.ipynb_checkpoints
+.DS_Store
+
+# Logs
+*.log

@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+# Virtualenvs
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# Env files
+.env
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
